@@ -87,6 +87,12 @@ bhasas tasya mahatmanah
 
 摘自: [此处](https://www.asitis.com/11/12.html)
 
+
+#### 梵文
+
+दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता ।  
+यदि भाः सदृशी सा स्याद् भासस्तस्य महात्मनः ॥ १२ ॥
+
 #### English Translation
 
 If hundreds of thousands of suns rose up at once into the sky, they might resemble the effulgence of the Supreme Person in that universal form.
@@ -148,7 +154,7 @@ Escapeth death; thou shalt alone survive.
 
 1. 至尊人格神说：我就是时间，世界最大的毁灭者。我到来是将要毁灭所有人。除了你们般度诸子，这里双方的战士均将丧生。
 
-2.  Krsna神对恐惧战争的王子说：“我是时间，所有世界的毁灭者。毁灭这个世界的所有事物是我的职责。 ”即便没有你的存在， 那些敌军之中的士兵， 一样不会幸免， 都会被我依依毁灭。 
+2.  Krsna神(毗湿奴的第八个化身) 对恐惧战争的王子说：“我是时间，所有世界的毁灭者。毁灭这个世界的所有事物是我的职责。 ”即便没有你的存在， 那些敌军之中的士兵， 一样不会幸免， 都会被我依依毁灭。 
 
 3. 我是世界最大的毀滅者-時間。我來此是為了世界的收圓(毀滅)，即使沒有你，現在與你對陣的戰士，亦將不復存在。 
 
@@ -167,6 +173,12 @@ mayaivaite nihatah purvam eva
 nimitta-matram bhava savya-sacin    
 
 摘自: [此处](https://www.asitis.com/11/33.html)
+
+
+#### 梵文
+
+तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम् ।   
+मयैवैते निहताः पूर्वमेव निमित्तमात्रं भव सव्यसाचिन् ॥ ३३ ॥
 
 #### English Translation
 
@@ -203,7 +215,7 @@ Bhagavad-Gita 薄伽梵歌 之中的Kurukshetra 之战        — 写于公元�
 
 画中上面四个头的那个应该是梵天, 印度教之中我唯一知道的四面神就是他了. 其他神祗我不认识, 吡湿奴没有看到. 
 
-![](http://a3.qpic.cn/psb?/V114G7Wz4MIQzk/QgW6ZwGT8ue0Gw7Jh5x3Vsozjlu4L8zteDR9qnYV*Wo!/b/dGoBAAAAAAAA&ek=1&kp=1&pt=0&bo=gAJoBAAAAAARMOk!&tl=3&su=055480209&tm=1602205200&sce=0-12-12&rf=2-9)
+![](https://lh3.googleusercontent.com/pw/AP1GczP2EhdaK0SR8cOZQHs5bcpL3uU8QRGZN4K8zWB_y27QP8eFE01pLxUwhyVab7nL2uvQJw7Bp2dkSlGHCITscKUQ5xZtKg6F5Ar5q4PhbKbhmdThf0fHZM0enropsbPMUmlAI51Dkxt_6cY71coznqFYng=w640-h1128-s-no-gm?authuser=0)
 
 ### 三位一体核爆
 
