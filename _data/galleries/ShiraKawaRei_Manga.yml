@@ -1,0 +1,15 @@
+# 使用方法:
+# 1. 此模板仅限于web 图片. 不用于本地图片
+# 2. 在original下面添加图片路径即可. 如果要加新图片, 就再复制粘贴一行 "- original:"
+# 3. 不要试图简化这个模板. 每一行每一个字符都不可缺, 已经尝试简化了, 下面这两行已经是最简形式, 不要强迫症去简化. 
+
+pictures:
+- original: https://lh3.googleusercontent.com/pw/AP1GczMp41UilxLzsNIKbXxgu-phnLGoUcOa4CQbEpqyEitEvKszv36w2zbyeq1Ew6ksioxgDleSIIyqLG82KKcxGrtP27felp_UaqRCinhf7VWWOMl40M3LXvCCC3S6KfVakvdQPJpkB-FE2QokeFysyhuPzA=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczPllCXhfLNEr0TfkJOGuFZBNX5J_DZvgK7A29PZ-K7EaSAtH7l7_dGXBYjQ5Jy2t8Z9Q2WOsGFeaIEbZ0-aJh3fmOFurrY_GByIAoOyhj6a4o-H5y2d-srkVxRN0Ngrjw9T6ajODbhFuAt43Dvg7vaQYg=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczOeP0sYrS25-fvy8OA82mX8YSogmj_rcCt7tamVtUmyrP0xLvQx5Cmv6vel40JoAAMt-MFnOz2SeGJ38a8sM2CqVRJsApvVvwGZL8mcUGkKqz1YdHxVV91LTjfW4TkgiJDdqgTx8xn1JAp5_HxqNWO2SQ=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczNug9oInfcvKZoqMf3JylMMr0YEuf5GhnBw1NT6ybQhPr6xQsZmJHWCF3tJLnOf33iSSzttZgSwAsOA-4itny5EV9fbES-0nBR35eVOR2zdVb0o4QGwQkik3NTcczAfFoYSZM-7ULOBqOW_vdvII6_5yw=w1178-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczMCYp6-r5eRLOPO9LybFT7yaguZ0reOoab7gU7dwS6iVOukjVnyNGpZFJJue7VWVfmWzP1RD80tUfggfanJTzTYPe3LXTyhaHVVFmiEbDE47H_HPRAHDsFRNdCp02Va-9JA9lk4NxKofAbrmB-XE2Ue-g=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczOk56ctuHPqnA75IpL464imUVfSwveXU-2mW1aB2pthjvkIi6HUMkweL-nUjGrJ1khjZgPR0L0JvS1e_FiHh_omNoEJosBS1qfMoLajc3dtcAd-FMVmECDdfyXKwoPHeyS02WbCK1PM84s_E9YnVgzuTA=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczN6BK9El6WPchlQB653jsSOCiQOQYAGiakUTvDjqOgjS2UJFA71sip-eX_3pwH8IJaDM3ymGM8jlXYKqVzZkSAgd5cSgqEtKKAfoHh4D8wqyOss1I_-a1W3BJ-Jkxlsm2rniK4LIlziXraE6E2-JHC8bA=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczM4OTorGDk3xY4fhhTg8WJ1wkPSYyvx1zPVaPQAzkuA_Ahx2qzq3RpEjQEj8txrYRw3d9UtVwDKprivTaZcXUQ6Fl9bbILfqsewYed8q-0QrCf88Cx_CpK0_CtnmkOKghWe2IOmRySB9muRDW6B0cnmyw=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczN5fgJ1ybSvLv9Xaw9plzimiXxHyvi177jlXcpGW_YJatSbjMevQtKIQNhZrpqg8P5RxXozClU4RrQa8rffi81j777D4j-L9Cb3PhPzYxUpz6UX5jya__jiSEFiBJnsKy7FLNB4rFntDo7StvZpr8l0MA=w859-h1289-s-no-gm?authuser=0
