@@ -1,0 +1,11 @@
+# 使用方法:
+# 1. 此模板仅限于web 图片. 不用于本地图片
+# 2. 在original下面添加图片路径即可. 如果要加新图片, 就再复制粘贴一行 "- original:"
+# 3. 不要试图简化这个模板. 每一行每一个字符都不可缺, 已经尝试简化了, 下面这两行已经是最简形式, 不要强迫症去简化. 
+
+pictures:
+- original: https://lh3.googleusercontent.com/pw/AP1GczOhx5z4rIxUjeT8YiOQBxCkMMSWzhkJGbeLt5oNODAdmEmHPhUeCO9ewNBoREVtxhvvrefURlPGRLDF-pZx1ZVq1sGjKng2q3abba8MmUGMfvGcIrKUhR5sf7Wit3TqY9IM1c5NW7QEqziCSuLyLukr4g=w1178-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczPGZFSXZj9vGJaiGbg9BPnd0sKmA9cIGClPOu4FnxVDX1avmgwxbA4jmnCjJeK8XWpMEJaaUHoyNfn-nJMb94Ysko-MBWDbgW-HSvnH-ZdypefJRHdv4w3M7B6tSJct3QSFWGtEVAMotozm7P3j3MIRiA=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczOdDIiVu-yzp1bc7jBBaUYTVTibSqU5YD9kQHMlgKSTk1FCYhThp45aMg5w6gpyUtbfEs3sXvfKR-39A0QjJ462Mr2tdtQi4BsTZTlVV_rdhUOYH8Qo_AUVTJngTtxKSHKvSrx0bx_4pElK2SERvrXPbw=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczPLAy8gKFhClMEpEABfh_DMNq8OPJL_m_dMa5uMbqFvGiX641om58dLvDv8RZil6to91xnkcl2Ksl4muAILi71ct51yNzwHdDRgCM1bgYgaaBZQCFCrSaN01YJZVawHUHpTSnp_6kpQfEpE_1F-1VAazA=w859-h1289-s-no-gm?authuser=0
+- original: https://lh3.googleusercontent.com/pw/AP1GczM9wyI-zNu6_oikQWdS2di3tuYtESSdxt7d50CIU8z2Zt_56aXuJtuPZXGhMClm9px9GjUh9wtEbYlM9Y3gN_OW9WzruXN6Ej-jQrISX5MTrt0SLOKES2Wp7Q40zMUPtBI0jE5fW0bU77tVUv1n1hYHYg=w859-h1289-s-no-gm?authuser=0
